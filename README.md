@@ -13,3 +13,5 @@ Run locally:
 ```
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+
+Media: `launch.png` (1080x1350) is the post image; `launch.mp4` (8s, 1080x1350) is the animated version. Both were generated procedurally in the build session (Pillow + ffmpeg), no borrowed assets.
